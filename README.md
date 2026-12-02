@@ -1,6 +1,7 @@
 # OPNsense Grafana Network Observability
 
-![Homelab firewall traffic visualization](screenshots/hero-firewall-traffic-visualization.webp)
+<img width="1200" height="627" alt="bonus_landscape_hero_1200x627" src="https://github.com/user-attachments/assets/24713ed9-c017-4a44-b9f4-cd9851d8c9f7" />
+
 
 A self-hosted network observability project that turns OPNsense firewall telemetry into enriched, searchable, and visual network context using **Grafana Alloy**, **Loki**, **LogQL**, **Grafana**, and GeoIP/ASN data.
 
@@ -105,7 +106,8 @@ Public addresses can then be enriched with geographic and ownership context befo
 
 ## GeoIP Enrichment with Grafana Alloy
 
-![GeoIP enrichment with Grafana Alloy](screenshots/geoip-alloy-configuration.webp)
+
+
 
 Alloy uses GeoIP data to add location context to parsed firewall events. In the configuration shown above, a GeoLite2 City database is referenced by the processing stage and the extracted values are preserved as structured fields.
 
@@ -122,7 +124,8 @@ Private RFC1918 addresses do not have meaningful public GeoIP locations, so geog
 
 ## Enriched Firewall Events
 
-![Enriched firewall events](screenshots/enriched-firewall-events.webp)
+<img width="1080" height="1350" alt="02_enriched_firewall_events" src="https://github.com/user-attachments/assets/ec8f619a-33dc-4865-a198-46c801415ea1" />
+
 
 The enriched event view combines the original network information with additional context such as:
 
@@ -140,7 +143,8 @@ Internal source IP addresses shown in public-facing screenshots are intentionall
 
 ## Firewall Traffic Visualization
 
-![Firewall traffic visualization](screenshots/firewall-traffic-visualization.webp)
+<img width="1080" height="1350" alt="01_firewall_traffic_visualization" src="https://github.com/user-attachments/assets/4b3d283f-04e0-4e84-b566-afb3cf09be56" />
+
 
 Grafana turns the enriched Loki data into a higher-level view of network activity.
 
