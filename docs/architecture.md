@@ -105,9 +105,3 @@ The pipeline can be verified layer by layer:
 
 Testing each layer independently makes it easier to distinguish a collection problem from a parsing, enrichment, storage, or visualization problem.
 
-## Security Notes
-
-- Do not place GeoIP credentials or other secrets directly in repository configuration.
-- Redact sensitive internal addressing before publishing screenshots when appropriate.
-- Keep management interfaces private.
-- Treat GeoIP and ASN data as supporting context rather than a security verdict.
